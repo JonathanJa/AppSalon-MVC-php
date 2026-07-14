@@ -1,0 +1,1 @@
+console.log("ejecutando desde el buscador js");
